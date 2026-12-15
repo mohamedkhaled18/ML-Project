@@ -1,24 +1,12 @@
-# Python 3.11+ required (scikit-learn 1.9.1 needs it; notebooks were run on 3.13)
-# Tkinter is part of the Python standard library but is installed separately on
-# some Linux systems:  sudo apt install python3-tk
-
-# --- Core ML / data ---
-numpy>=2.0
-pandas>=2.2
-scipy>=1.13
-# Must match the version the .pkl files in models/ were saved with
-scikit-learn==1.9.1
-joblib>=1.4
-
-# --- Image part (Part B) ---
-opencv-python>=4.9
-scikit-image>=0.24
-pillow>=10.0
-
-# --- Text part (Part C) ---
-nltk>=3.9
-
-# --- Notebooks / plotting ---
-matplotlib>=3.8
-seaborn>=0.13
-jupyter>=1.0
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
+seaborn
+scikit-image
+opencv-python
+Pillow
+nltk
+jupyter
