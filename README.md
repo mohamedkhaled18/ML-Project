@@ -38,7 +38,7 @@ ML-Project/
 
 ## Installation
 
-Python 3.9 or newer is needed.
+Python 3.11 or newer is needed (the notebooks were run on Python 3.13).
 
 ```bash
 git clone https://github.com/mohamedkhaled18/ML-Project.git
